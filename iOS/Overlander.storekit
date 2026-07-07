@@ -1,0 +1,42 @@
+{
+  "identifier" : "OverlanderStoreKitConfig",
+  "nonRenewingSubscriptions" : [],
+  "products" : [],
+  "settings" : {
+    "_developerTeamID" : "W7Q885Q59C"
+  },
+  "subscriptionGroups" : [
+    {
+      "id" : "OverlanderProGroup",
+      "localizations" : [],
+      "name" : "Overlander's Log Pro",
+      "subscriptions" : [
+        {
+          "adHocOffers" : [],
+          "codeOffers" : [],
+          "displayPrice" : "2.99",
+          "familyShareable" : false,
+          "groupNumber" : 1,
+          "internalID" : "overlander_pro_monthly",
+          "introductoryOffer" : null,
+          "localizations" : [
+            {
+              "description" : "Unlimited legs, offline map pins, and full trip export",
+              "displayName" : "Overlander's Log Pro",
+              "locale" : "en_US"
+            }
+          ],
+          "productID" : "com.shimondeitel.overlander.pro.monthly",
+          "recurringSubscriptionPeriod" : "P1M",
+          "referenceName" : "Overlander Pro Monthly",
+          "subscriptionGroupID" : "OverlanderProGroup",
+          "type" : "RecurringSubscription"
+        }
+      ]
+    }
+  ],
+  "version" : {
+    "major" : 3,
+    "minor" : 0
+  }
+}
